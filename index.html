@@ -318,14 +318,29 @@
         Please select at least 1 pizza before ordering.
       </div>
 
-      <label class="field-label" for="slot">Collection Time</label>
+<div class="split-row">
 
-      <select id="slot" name="slot" required>
-        <option value="18:00">18:00</option>
-        <option value="18:30">18:30</option>
-        <option value="19:00">19:00</option>
-        <option value="19:30">19:30</option>
-      </select>
+  <div>
+    <label class="field-label" for="slot">Collection Time</label>
+
+    <select id="slot" name="slot" required>
+      <option value="18:00">18:00</option>
+      <option value="18:30">18:30</option>
+      <option value="19:00">19:00</option>
+      <option value="19:30">19:30</option>
+    </select>
+  </div>
+
+  <div>
+    <label class="field-label" for="paymentType">Payment Type</label>
+
+    <select id="paymentType" name="payment_type" required>
+      <option value="COLLECTION" selected>Pay on Collection</option>
+      <option value="ONLINE">Pay Online</option>
+    </select>
+  </div>
+
+</div>
 
       <div class="split-row">
 
